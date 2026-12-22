@@ -25,7 +25,7 @@ location: Metro Manila, Philippines
 education: BS Computer Science, Major in Software Technology @ De La Salle University
 graduating: August 2027 (expected)
 currently:
-  - AI Engineer (Part-Time) @ Fuller Focus
+  - AI Engineer Intern @ Fuller Focus
   - Co-Founder & Head of Development @ Katabase
 interests: [AI Engineering, Data Systems, Process Automation, Full-Stack Development]
 ```
