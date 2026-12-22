@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://haniellejermayn-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://haniellejermayn.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:chua.haniellejermayn@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/hanielle-jermayn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOC41aDQuMlYyMkgyek00LjEgMmEyLjQgMi40IDAgMSAxIDAgNC44IDIuNCAyLjQgMCAwIDEgMC00Ljh6TTguOCA4LjVoNHYxLjljLjYtMS4xIDItMi4yIDQuMTAwLTIuMjAwIDQuMzAwIDAgNS4xMDAgMi44MDAgNS4xMDAgNi41MDBWMjJoLTQuMjAwdi02LjUwMGMwLTEuNjAwIDAtMy42MDAtMi4yMDAtMy42MDBzLTIuNTAwIDEuNzAwLTIuNTAwIDMuNTAwVjIySDguODAweiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"/></a>
 </p>
